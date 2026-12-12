@@ -116,6 +116,102 @@ const FIXED_MATCHES_BY_WEEK = {
     { id: "w17_m2", homeTeam: "Gaziantep FK", awayTeam: "Galatasaray" },
     { id: "w17_m3", homeTeam: "Fenerbahçe", awayTeam: "Amed SF" },
     { id: "w17_m4", homeTeam: "Erzurum FK", awayTeam: "Trabzonspor" }
+  ],
+  "18. Hafta": [
+    { id: "w18_m1", homeTeam: "Eyüpspor", awayTeam: "Beşiktaş" },
+    { id: "w18_m2", homeTeam: "Çorum FK", awayTeam: "Galatasaray" },
+    { id: "w18_m3", homeTeam: "Fenerbahçe", awayTeam: "Gençlerbirliği" },
+    { id: "w18_m4", homeTeam: "Trabzonspor", awayTeam: "Kasımpaşa" }
+  ],
+  "19. Hafta": [
+    { id: "w19_m1", homeTeam: "Beşiktaş", awayTeam: "Alanyaspor" },
+    { id: "w19_m2", homeTeam: "Galatasaray", awayTeam: "Erzurumspor FK" },
+    { id: "w19_m3", homeTeam: "Konyaspor", awayTeam: "Fenerbahçe" },
+    { id: "w19_m4", homeTeam: "Başakşehir", awayTeam: "Trabzonspor" }
+  ],
+  "20. Hafta": [
+    { id: "w20_m1", homeTeam: "Çorum FK", awayTeam: "Beşiktaş" },
+    { id: "w20_m2", homeTeam: "Göztepe", awayTeam: "Galatasaray" },
+    { id: "w20_m3", homeTeam: "Fenerbahçe", awayTeam: "Samsunspor" },
+    { id: "w20_m4", homeTeam: "Trabzonspor", awayTeam: "Amed SF" }
+  ],
+  "21. Hafta": [
+    { id: "w21_m1", homeTeam: "Beşiktaş", awayTeam: "Fenerbahçe" },
+    { id: "w21_m2", homeTeam: "Galatasaray", awayTeam: "Başakşehir" },
+    { id: "w21_m3", homeTeam: "Gençlerbirliği", awayTeam: "Trabzonspor" }
+  ],
+  "22. Hafta": [
+    { id: "w22_m1", homeTeam: "Erzurumspor FK", awayTeam: "Beşiktaş" },
+    { id: "w22_m2", homeTeam: "Kocaelispor", awayTeam: "Galatasaray" },
+    { id: "w22_m3", homeTeam: "Fenerbahçe", awayTeam: "Gaziantep FK" },
+    { id: "w22_m4", homeTeam: "Trabzonspor", awayTeam: "Konyaspor" }
+  ],
+  "23. Hafta": [
+    { id: "w23_m1", homeTeam: "Beşiktaş", awayTeam: "Amed SF" },
+    { id: "w23_m2", homeTeam: "Galatasaray", awayTeam: "Trabzonspor" },
+    { id: "w23_m3", homeTeam: "Eyüpspor", awayTeam: "Fenerbahçe" }
+  ],
+  "24. Hafta": [
+    { id: "w24_m1", homeTeam: "Kocaelispor", awayTeam: "Beşiktaş" },
+    { id: "w24_m2", homeTeam: "Kasımpaşa", awayTeam: "Galatasaray" },
+    { id: "w24_m3", homeTeam: "Fenerbahçe", awayTeam: "Rizespor" },
+    { id: "w24_m4", homeTeam: "Trabzonspor", awayTeam: "Samsunspor" }
+  ],
+  "25. Hafta": [
+    { id: "w25_m1", homeTeam: "Beşiktaş", awayTeam: "Trabzonspor" },
+    { id: "w25_m2", homeTeam: "Galatasaray", awayTeam: "Gençlerbirliği" },
+    { id: "w25_m3", homeTeam: "Alanyaspor", awayTeam: "Fenerbahçe" }
+  ],
+  "26. Hafta": [
+    { id: "w26_m1", homeTeam: "Başakşehir", awayTeam: "Beşiktaş" },
+    { id: "w26_m2", homeTeam: "Fenerbahçe", awayTeam: "Galatasaray" },
+    { id: "w26_m3", homeTeam: "Trabzonspor", awayTeam: "Çaykur Rizespor" }
+  ],
+  "27. Hafta": [
+    { id: "w27_m1", homeTeam: "Beşiktaş", awayTeam: "Kasımpaşa" },
+    { id: "w27_m2", homeTeam: "Galatasaray", awayTeam: "Konyaspor" },
+    { id: "w27_m3", homeTeam: "Göztepe", awayTeam: "Fenerbahçe" },
+    { id: "w27_m4", homeTeam: "Gaziantep FK", awayTeam: "Trabzonspor" }
+  ],
+  "28. Hafta": [
+    { id: "w28_m1", homeTeam: "Gençlerbirliği", awayTeam: "Beşiktaş" },
+    { id: "w28_m2", homeTeam: "Amed SF", awayTeam: "Galatasaray" },
+    { id: "w28_m3", homeTeam: "Fenerbahçe", awayTeam: "Çorum FK" },
+    { id: "w28_m4", homeTeam: "Trabzonspor", awayTeam: "Alanyaspor" }
+  ],
+  "29. Hafta": [
+    { id: "w29_m1", homeTeam: "Beşiktaş", awayTeam: "Konyaspor" },
+    { id: "w29_m2", homeTeam: "Samsunspor", awayTeam: "Galatasaray" },
+    { id: "w29_m3", homeTeam: "Fenerbahçe", awayTeam: "Kocaelispor" },
+    { id: "w29_m4", homeTeam: "Eyüpspor", awayTeam: "Trabzonspor" }
+  ],
+  "30. Hafta": [
+    { id: "w30_m1", homeTeam: "Galatasaray", awayTeam: "Beşiktaş" },
+    { id: "w30_m2", homeTeam: "Erzurumspor FK", awayTeam: "Fenerbahçe" },
+    { id: "w30_m3", homeTeam: "Trabzonspor", awayTeam: "Göztepe" }
+  ],
+  "31. Hafta": [
+    { id: "w31_m1", homeTeam: "Samsunspor", awayTeam: "Beşiktaş" },
+    { id: "w31_m2", homeTeam: "Rizespor", awayTeam: "Galatasaray" },
+    { id: "w31_m3", homeTeam: "Fenerbahçe", awayTeam: "Başakşehir" },
+    { id: "w31_m4", homeTeam: "Çorum FK", awayTeam: "Trabzonspor" }
+  ],
+  "32. Hafta": [
+    { id: "w32_m1", homeTeam: "Beşiktaş", awayTeam: "Gaziantep FK" },
+    { id: "w32_m2", homeTeam: "Galatasaray", awayTeam: "Eyüpspor" },
+    { id: "w32_m3", homeTeam: "Trabzonspor", awayTeam: "Fenerbahçe" }
+  ],
+  "33. Hafta": [
+    { id: "w33_m1", homeTeam: "Rizespor", awayTeam: "Beşiktaş" },
+    { id: "w33_m2", homeTeam: "Alanyaspor", awayTeam: "Galatasaray" },
+    { id: "w33_m3", homeTeam: "Fenerbahçe", awayTeam: "Kasımpaşa" },
+    { id: "w33_m4", homeTeam: "Kocaelispor", awayTeam: "Trabzonspor" }
+  ],
+  "34. Hafta": [
+    { id: "w34_m1", homeTeam: "Beşiktaş", awayTeam: "Göztepe" },
+    { id: "w34_m2", homeTeam: "Galatasaray", awayTeam: "Gaziantep FK" },
+    { id: "w34_m3", homeTeam: "Amed SF", awayTeam: "Fenerbahçe" },
+    { id: "w34_m4", homeTeam: "Trabzonspor", awayTeam: "Erzurum FK" }
   ]
 };
 
