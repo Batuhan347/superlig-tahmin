@@ -212,7 +212,7 @@ const FIXED_MATCHES_BY_WEEK = {
     { id: "w34_m2", homeTeam: "Galatasaray", awayTeam: "Gaziantep FK" },
     { id: "w34_m3", homeTeam: "Amed SF", awayTeam: "Fenerbahçe" },
     { id: "w34_m4", homeTeam: "Trabzonspor", awayTeam: "Erzurum FK" }
-  ]
+  ],
 };
 
 // ---------------------------------------------------------------------
